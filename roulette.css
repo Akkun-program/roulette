@@ -1,0 +1,62 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  width: 220px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#namelist {
+  list-style: none;
+  padding: 0;
+  max-width: 320px;
+  margin: 20px auto;
+}
+
+.name-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  margin: 8px 0;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+}
+
+.delete-button {
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+#drawButton {
+  background-color: #2563eb;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 28px;
+  margin-top: 20px;
+}
+
+#drawButton:hover {
+  background-color: #1d4ed8;
+}
+
+#result {
+  margin-top: 24px;
+  font-size: 28px;
+  color: #2563eb;
+}
